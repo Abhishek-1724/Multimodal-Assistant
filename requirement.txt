@@ -1,0 +1,8 @@
+flask>=2.0.0
+torch>=1.10.0
+transformers>=4.15.0
+easyocr
+python-dotenv
+speechrecognition
+pyttsx3
+newspaper3k
